@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="/css/theme.css">
+    <link rel="stylesheet" href="/css/auth-form.css">
+</head>
+
+<body class="center-screen">
+    <div class="auth-wrapper">
+        <div class="auth-card" role="region" aria-labelledby="login-heading">
+            <header>
+                <h1 id="login-heading">Welcome back</h1>
+                <p class="text-dim" style="margin:0; font-size:.8rem;">Sign in to continue</p>
+            </header>
+            <form class="auth-form" action="/auth/login" method="POST" autocomplete="on">
+                <div class="field">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="you@example.com" required autofocus>
+                </div>
+                <div class="field">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" placeholder="••••••••" required>
+                </div>
+                <div class="actions">
+                    <button type="submit">Login</button>
+                    <p class="muted-link">Don't have an account? <a href="/auth/register">Register</a></p>
+                </div>
+            </form>
+        </div>
+    </div>
+    <!-- Theme toggling script removed: system preference only -->
+</body>
+
+</html>
